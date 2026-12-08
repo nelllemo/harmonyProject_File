@@ -1,0 +1,25 @@
+# 依赖与构建缓存（DevEco / hvigor 自动生成，无需提交）
+oh_modules/
+node_modules/
+.ohpm/
+.hvigor/
+build/
+.preview/
+.cxx/
+
+# IDE 配置与本机路径
+.idea/
+.vscode/
+local.properties
+*.iml
+
+# 构建产物
+*.hap
+*.hsp
+*.har
+*.app
+*.abc
+
+# 系统文件
+.DS_Store
+Thumbs.db
